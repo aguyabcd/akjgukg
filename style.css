@@ -1,0 +1,481 @@
+/* 
+  Pushpanjurii - Premium Flower Shop Styles 
+  Theme: Elegant, Natural, Sophisticated
+*/
+
+:root {
+  /* Color Palette */
+  --color-primary: #2D5D4B;
+  /* Deep elegant green */
+  --color-secondary: #D4A373;
+  /* Earthy gold/bronze accent */
+  --color-bg-light: #F4C2C2;
+  /* Tea Rose (Light Pink) */
+  --color-bg-white: #FFFFFF;
+  --color-bg-pink-base: #FFF0F5;
+  /* Lavender Blush (Very Pale Pink) */
+  --color-text-main: #2C2C2C;
+  /* Dark gray for text */
+  --color-text-light: #666666;
+  --color-danger: #E53E3E;
+  --color-success: #38A169;
+
+  /* Typography */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+
+  /* Spacing */
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 32px;
+  --spacing-xl: 64px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  line-height: 1.6;
+  color: var(--color-text-main);
+  background-color: var(--color-bg-pink-base);
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-md);
+  font-weight: 700;
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text-light);
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+.section {
+  padding: var(--spacing-xl) 0;
+}
+
+.bg-light {
+  background-color: var(--color-bg-light);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background-color: var(--color-secondary);
+  margin: 0 auto;
+}
+
+.section-description {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 50px;
+  /* Pill shape */
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #1a3c30;
+  /* Darker green */
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+.btn-secondary:hover {
+  background-color: #b88656;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.full-width {
+  width: 100%;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: var(--shadow-sm);
+  padding: 15px 0;
+  backdrop-filter: blur(10px);
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: var(--color-text-main);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: var(--color-secondary);
+}
+
+.btn-login {
+  padding: 8px 20px;
+  border: 1px solid var(--color-primary);
+  border-radius: 20px;
+  color: var(--color-primary) !important;
+}
+
+.btn-login:hover {
+  background-color: var(--color-primary);
+  color: white !important;
+}
+
+/* Hamburger Menu (Mobile) */
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: var(--color-primary);
+  margin: 5px 0;
+}
+
+/* Hero Section */
+.hero {
+  height: 80vh;
+  background-image: linear-gradient(rgba(244, 194, 194, 0.4), rgba(244, 194, 194, 0.4)), url('https://images.unsplash.com/photo-1596023402339-064328fb6bbb?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+  /* Professional placeholder image */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--color-primary);
+  margin-top: -70px;
+  /* Pull behind navbar if transparent header is desired, else 0*/
+  padding-top: 70px;
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 20px;
+  animation: fadeIn 1.5s ease-out;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(5px);
+  border-radius: 20px;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: var(--color-primary);
+  margin-bottom: 20px;
+  text-shadow: none;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  color: var(--color-text-main);
+  margin-bottom: 30px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Cards Grid */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+
+.card-image {
+  height: 250px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-image img {
+  transform: scale(1.1);
+}
+
+.card-details {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-details h3 {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: var(--color-text-main);
+}
+
+.price {
+  color: var(--color-secondary);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* Forms */
+.form-container {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: var(--color-text-main);
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"],
+input[type="tel"] {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: var(--font-body);
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+}
+
+.form-message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 600;
+  min-height: 24px;
+}
+
+/* Footer & Contact */
+.footer-cta {
+  background-color: var(--color-primary);
+  color: white;
+  text-align: center;
+}
+
+.footer-cta h2 {
+  color: white;
+}
+
+.footer-cta p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.contact-info {
+  margin-top: 30px;
+  font-size: 1.2rem;
+}
+
+footer {
+  background-color: #1a3c30;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .navbar .nav-links {
+    display: none;
+    /* In a real app, we'd toggle a class to show it */
+    /* Minimal implementation just hides it for simplicity unless JS toggles */
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  /* Simple mobile menu implementation overrides */
+  .nav-links.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 20px;
+    box-shadow: var(--shadow-md);
+  }
+
+  .section-header h2 {
+    font-size: 2rem;
+  }
+}

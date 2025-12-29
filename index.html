@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pushpanjurii | Exquisite Floral Arrangements</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <a href="#">
+          <img src="img/logo.jpg" alt="Pushpanjuri Logo" class="logo-img">
+          Pushpanjurii
+        </a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#shop">Collection</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li><a href="#login" class="btn-login">Login</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-content">
+      <h1>Fresh Flowers for Every Moment</h1>
+      <p>Delivering happiness, elegance, and emotion with every petal.</p>
+      <a href="#shop" class="btn btn-primary">Shop Collection</a>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>About Pushpanjurii</h2>
+        <div class="divider"></div>
+      </div>
+      <p class="section-description">
+        Pushpanjurii is more than just a flower shop; we are curators of emotion.
+        Specializing in exquisite arrangements for weddings, birthdays,
+        and everyday moments that deserve to be extraordinary.
+      </p>
+    </div>
+  </section>
+
+  <!-- Shop Section -->
+  <section id="shop" class="section bg-light">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Collection</h2>
+        <div class="divider"></div>
+      </div>
+
+      <div class="cards">
+
+        <!-- Product Card 1 -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/rose.jpeg" alt="Red Roses Bouquet">
+          </div>
+          <div class="card-details">
+            <h3>Classic Red Roses</h3>
+            <p class="price">₹299</p>
+            <button onclick="openOrder('Red Roses')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 2 -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/Lilies.webp" alt="White Lilies">
+          </div>
+          <div class="card-details">
+            <h3>Pure White Lilies</h3>
+            <p class="price">₹399</p>
+            <button onclick="openOrder('White Lilies')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 5 -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/jasmin.png" alt="Jasmine">
+          </div>
+          <div class="card-details">
+            <h3>Fragrant Jasmine</h3>
+            <p class="price">₹249</p>
+            <button onclick="openOrder('Jasmine')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 7 -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/periwinkle.jpg" alt="Periwinkle">
+          </div>
+          <div class="card-details">
+            <h3>Charming Periwinkle</h3>
+            <p class="price">₹149</p>
+            <button onclick="openOrder('Periwinkle')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 8 -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/tulip.jpeg" alt="Pink Tulips">
+          </div>
+          <div class="card-details">
+            <h3>Elegant Tulips</h3>
+            <p class="price">₹349</p>
+            <button onclick="openOrder('Pink Tulips')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 3 (Restored) -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/Genda.webp" alt="Marigold">
+          </div>
+          <div class="card-details">
+            <h3>Festive Marigold</h3>
+            <p class="price">₹199</p>
+            <button onclick="openOrder('Marigold')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 4 (Restored) -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/hibiscus.jpeg" alt="Hibiscus">
+          </div>
+          <div class="card-details">
+            <h3>Vibrant Hibiscus</h3>
+            <p class="price">₹199</p>
+            <button onclick="openOrder('Hibiscus')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Product Card 6 (Restored) -->
+        <div class="card">
+          <div class="card-image">
+            <img src="img/lotus.jpg" alt="Lotus">
+          </div>
+          <div class="card-details">
+            <h3>Divine Lotus</h3>
+            <p class="price">₹299</p>
+            <button onclick="openOrder('Lotus')" class="btn btn-outline">Order Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Form Section -->
+  <section id="order" class="section form-section">
+    <div class="container">
+      <div class="form-container">
+        <h2>Place Your Order</h2>
+        <form onsubmit="return submitOrder()">
+          <div class="form-group">
+            <label for="flower">Selected Bouquet</label>
+            <input type="text" id="flower" readonly>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Your Name" required>
+          </div>
+          <div class="form-group">
+            <input type="text" placeholder="Delivery Address" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" placeholder="Mobile Number" required>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Confirm Order</button>
+          <p id="orderMsg" class="form-message"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Login Form Section -->
+  <section id="login" class="section bg-light">
+    <div class="container">
+      <div class="form-container">
+        <h2>Member Login</h2>
+        <form onsubmit="return loginUser()">
+          <div class="form-group">
+            <input type="text" id="username" placeholder="Username" required>
+          </div>
+          <div class="form-group">
+            <input type="password" id="password" placeholder="Password" required>
+          </div>
+          <button type="submit" class="btn btn-secondary full-width">Login</button>
+          <p id="message" class="form-message"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership Benefits Section -->
+  <section id="membership" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Membership Benefits</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <div class="card-details">
+            <h3>Exclusive Discounts</h3>
+            <p>Enjoy flat 15% off on all bouquets and arrangements all year round.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-details">
+            <h3>Free Delivery</h3>
+            <p>Get unlimited free delivery on all orders above ₹499. No hidden charges.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-details">
+            <h3>Early Access</h3>
+            <p>Members get early access to our seasonal collections and limited edition flowers.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-details">
+            <h3>Birthday Surprise</h3>
+            <p>Receive a special complimentary bouquet on your birthday as a token of our love.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section footer-cta">
+    <div class="container">
+      <h2>Get in Touch</h2>
+      <p>Have a custom request? We'd love to hear from you.</p>
+      <div class="contact-info">
+        <p>support@pushpanjurii.com</p>>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Pushpanjurii. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
