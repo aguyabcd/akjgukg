@@ -245,6 +245,19 @@ img {
   color: white !important;
 }
 
+.btn-signup {
+  padding: 8px 20px;
+  background-color: var(--color-primary);
+  border-radius: 20px;
+  color: white !important;
+  border: 1px solid var(--color-primary);
+}
+
+.btn-signup:hover {
+  background-color: #1a3c30;
+  transform: translateY(-2px);
+}
+
 /* Hamburger Menu (Mobile) */
 .hamburger {
   display: none;
@@ -444,6 +457,51 @@ footer {
   text-align: center;
   padding: 20px 0;
   font-size: 0.9rem;
+}
+
+/* Bouquet Selection Section */
+.bouquet-selection {
+  padding: 20px;
+  background-color: var(--color-bg-light);
+  border-radius: 10px;
+  text-align: center;
+}
+
+.bouquet-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.bouquet-item {
+  text-align: center;
+}
+
+.bouquet-item img {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.bouquet-item label {
+  display: block;
+  margin-top: 10px;
+  font-size: 1rem;
+  color: var(--color-text-main);
+}
+
+#submit-selection {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: var(--color-primary);
+  color: var(--color-bg-white);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#submit-selection:hover {
+  background-color: var(--color-secondary);
 }
 
 /* Responsive Design */
